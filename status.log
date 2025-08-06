@@ -157,3 +157,9 @@
 2025-08-03T15:34:00.042Z [[32minfo[39m]: Server running on port 3002
 2025-08-05T16:09:29.897Z [[32minfo[39m]:  MongoDB connected: ac-ukphakb-shard-00-00.kegggrk.mongodb.net
 2025-08-05T16:09:29.917Z [[32minfo[39m]: Server running on port 3002
+2025-08-05T16:26:41.064Z [[32minfo[39m]:  MongoDB connected: ac-ukphakb-shard-00-00.kegggrk.mongodb.net
+2025-08-05T16:26:41.073Z [[32minfo[39m]: Server running on port 3002
+2025-08-05T16:27:23.376Z [[32minfo[39m]:  MongoDB connected: ac-ukphakb-shard-00-02.kegggrk.mongodb.net
+2025-08-05T16:27:23.382Z [[32minfo[39m]: Server running on port 3002
+2025-08-06T05:39:48.802Z [[32minfo[39m]:  MongoDB connected: ac-ukphakb-shard-00-00.kegggrk.mongodb.net
+2025-08-06T05:39:48.820Z [[32minfo[39m]: Server running on port 3002

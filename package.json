@@ -4,8 +4,7 @@
   "main": "app.js",
   "scripts": {
     "build": "tsc",
-    "stage": "tsc && git add .",
-    "dev": "nodemon app.ts",
+   "dev": "nodemon --watch . --exec ts-node app.ts",
     "start": "node dist/app.js"
   },
   "keywords": [],
